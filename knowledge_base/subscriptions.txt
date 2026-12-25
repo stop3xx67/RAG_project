@@ -1,0 +1,25 @@
+CloudDesk Subscription Management
+
+Customers can manage their subscriptions through the Billing section of their account settings.
+
+Subscription upgrades take effect immediately. Customers are charged a prorated amount based on the remaining billing period.
+
+Subscription downgrades take effect at the end of the current billing period.
+
+Customers can cancel their subscriptions at any time without paying a cancellation fee.
+
+After cancellation, customers retain access to paid features until the end of their current billing period.
+
+Once the paid subscription expires, the account automatically switches to the Free plan.
+
+If a payment fails, CloudDesk attempts to process the payment again after 3 days and 7 days.
+
+Accounts with unpaid invoices are restricted after a 14-day grace period.
+
+CloudDesk accepts Visa, Mastercard, American Express, and PayPal.
+
+Enterprise customers can also pay through bank transfers.
+
+Customers can download invoices from the Billing History section.
+
+Subscription-related questions should be sent to billing@clouddesk.example.

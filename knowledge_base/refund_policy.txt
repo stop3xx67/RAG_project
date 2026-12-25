@@ -1,0 +1,19 @@
+CloudDesk Refund Policy
+
+Customers may request a full refund within 14 calendar days of their first subscription payment.
+
+Refund requests submitted after the 14-day period are generally not eligible for reimbursement.
+
+Monthly subscription renewals are non-refundable unless a duplicate payment or billing error has occurred.
+
+Annual subscriptions are eligible for a full refund within 14 days of the initial purchase. After this period, unused subscription months are not refundable.
+
+To request a refund, customers must contact billing@clouddesk.example and provide their account email address, transaction ID, and reason for the request.
+
+Refund requests are reviewed within 3 business days.
+
+Approved refunds are returned to the original payment method within 5 to 10 business days.
+
+Customers who experience a confirmed service outage lasting more than 24 consecutive hours may request account credit.
+
+Enterprise customers may have different refund conditions specified in their individual contracts.

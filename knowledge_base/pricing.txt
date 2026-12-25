@@ -1,0 +1,17 @@
+CloudDesk Pricing and Plans
+
+CloudDesk offers four subscription plans: Free, Basic, Professional, and Enterprise.
+
+The Free plan costs $0 per month. It includes up to 3 team members, 2 active projects, and 1 GB of cloud storage.
+
+The Basic plan costs $12 per user per month. It includes unlimited projects, 10 GB of storage per user, and standard email support.
+
+The Professional plan costs $29 per user per month. It includes 100 GB of storage per user, advanced analytics, automation tools, API access, and priority customer support.
+
+The Enterprise plan starts at $79 per user per month. It includes unlimited storage, single sign-on, advanced security controls, audit logs, and a dedicated account manager.
+
+Customers who choose annual billing receive a 20% discount on Basic and Professional plans.
+
+All new customers can activate a 14-day Professional trial without providing payment information.
+
+Prices are listed in US dollars and do not include applicable taxes.

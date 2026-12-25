@@ -1,0 +1,23 @@
+CloudDesk Account Management
+
+Users can create a CloudDesk account using an email address or a supported Google account.
+
+Passwords must contain at least 12 characters, including one uppercase letter, one lowercase letter, and one number.
+
+Users who forget their password can request a password reset link from the login page.
+
+Password reset links expire after 60 minutes.
+
+After five consecutive unsuccessful login attempts, the account is temporarily locked for 15 minutes.
+
+Users can change their email address through Account Settings. The new email address must be verified before the change becomes effective.
+
+Organization administrators can invite new team members, assign permissions, and remove users from their workspace.
+
+CloudDesk supports three workspace roles: Administrator, Editor, and Viewer.
+
+Administrators have full workspace access. Editors can create and modify content. Viewers have read-only access.
+
+Users can request permanent account deletion through Privacy Settings.
+
+Account deletion is completed within 30 days. Users should export important documents before submitting a deletion request.

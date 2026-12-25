@@ -1,0 +1,21 @@
+CloudDesk Technical Support
+
+CloudDesk provides technical assistance through email, live chat, and its online help center.
+
+Free plan users can access the help center and community forum.
+
+Basic plan customers receive email support with a maximum initial response time of 24 hours.
+
+Professional customers receive priority support with a maximum initial response time of 4 hours.
+
+Enterprise customers receive 24/7 technical support with a maximum initial response time of 1 hour for critical incidents.
+
+If the application fails to load, users should clear their browser cache, check their internet connection, and update their browser.
+
+CloudDesk officially supports the latest two versions of Chrome, Firefox, Safari, and Microsoft Edge.
+
+If file uploads fail, users should check their available storage and file size. The maximum individual file size is 500 MB for Basic users and 5 GB for Professional and Enterprise users.
+
+Technical support requests should include the account email, device information, error message, and a description of the problem.
+
+Support requests can be submitted to support@clouddesk.example.
