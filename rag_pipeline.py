@@ -4,9 +4,12 @@ from llm_client import get_response
 
 
 def rag_pipeline(query: str) -> str:
-    relevant_chunks = get_collection(query, hybrid=True)
-    context = build_context(relevant_chunks)
+    relevant_chunks = get_collection(query, hybrid=False)
 
+    if not relevant_chunks:
+        return 'I do not have enough information to answer this question.'
+
+    context = build_context(relevant_chunks)
     response = get_response(query, context)
 
     return response

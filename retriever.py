@@ -2,7 +2,7 @@ from embeddings import generate_query_embedding
 from weaviate.classes.query import MetadataQuery
 
 
-def retrieve(collection, query: str, top_k: int = 5):
+def retrieve(collection, query: str, top_k: int = 5, treshold: float = 0.6):
     query_embedding = generate_query_embedding(query)
 
     response = collection.query.near_vector(
@@ -11,7 +11,13 @@ def retrieve(collection, query: str, top_k: int = 5):
         return_metadata=MetadataQuery(distance=True)
         )
 
-    return response.objects
+    relevant_chunks = list()
+
+    for obj in response.objects:
+        if obj.metadata.distance <= treshold:
+            relevant_chunks.append(obj)
+
+    return relevant_chunks
 
 
 def hybrid_retrieve(collection, query: str, top_k: int = 5):
